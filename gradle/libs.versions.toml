@@ -1,0 +1,45 @@
+[versions]
+# libraries
+annotations = "26.1.0"
+jspecify    = "1.0.0"
+# mods
+jei                  = "4.16.1.302" # Just Enough Items 4.16.1.302
+theOneProbe          = "2667280"    # The One Probe 1.4.28
+codechickenlib = "3.2.3.358"
+modularui = "2.4.3"
+groovyscript = "1.1.1"
+crafttweaker = "1.12-4.1.20.700"
+ae2uel = "v0.56.4"
+ctm = "2915363" # CTM 1.0.2.31
+
+journeymap = "5172461" # JourneyMap 5.7.1p3
+voxelmap = "3029445" # VoxelMap 1.9.28
+xaeros = "5394758" # Xaero's Minimap 24.2.0
+opencomputers = "5274236" # OpenComputers 1.8.5+179e1c3
+hwyla = "2568751" # Hwyla 1.8.26-B41
+baubles = "2518667" # Baubles 1.5.2
+forestry = "2684780" # Forestry 5.8.2.387
+chisel = "2915375" # Chisel 1.0.2.45
+
+[libraries]
+# libraries
+annotations = { group = "org.jetbrains", name = "annotations", version.ref = "annotations" }
+jspecify = { group = "org.jspecify", name = "jspecify", version.ref = "jspecify" }
+# mods
+jei = { group = "mezz.jei", name = "jei_1.12.2", version.ref = "jei" }
+theOneProbe = { group = "curse.maven", name = "top-245211", version.ref = "theOneProbe" }
+codechickenlib = { group = "codechicken", name = "codechickenlib", version.ref = "codechickenlib" }
+modularui = { group = "com.cleanroommc", name = "modularui", version.ref = "modularui" }
+groovyscript = { group = "com.cleanroommc", name = "groovyscript", version.ref = "groovyscript" }
+crafttweaker = { group = "CraftTweaker2", name = "CraftTweaker2-MC1120-Main", version.ref = "crafttweaker" }
+ae2uel = { group = "appeng", name = "ae2-uel", version.ref = "ae2uel" }
+ctm = { group = "curse.maven", name = "ctm-267602", version.ref = "ctm" }
+
+journeymap = { group = "curse.maven", name = "journeymap-32274", version.ref = "journeymap" }
+voxelmap = { group = "curse.maven", name = "voxelmap-225179", version.ref = "voxelmap" }
+xaeros = { group = "curse.maven", name = "xaeros_minimap-263420", version.ref = "xaeros" }
+opencomputers = { group = "curse.maven", name = "opencomputers-223008", version.ref = "opencomputers" }
+hwyla = { group = "curse.maven", name = "hwyla-253449", version.ref = "hwyla" }
+baubles = { group = "curse.maven", name = "baubles-227083", version.ref = "baubles" }
+forestry = { group = "curse.maven", name = "forestry-59751", version.ref = "forestry" }
+chisel = { group = "curse.maven", name = "chisel-235279", version.ref = "chisel" }
