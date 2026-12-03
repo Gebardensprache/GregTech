@@ -15,4 +15,4 @@ To maximize compatibility with original mod, no new content will be added.
 ### Credits
 Origin mod is from the [GregTechCEu Team](https://github.com/GregTechCEu).  
 
-Build scripts are mixed of [GregTechCEu/Buildscript](https://github.com/GregTechCEu/Buildscript) & [MagicSweepy/ModDevTemplate](https://github.com/MagicSweepy/ModDevTemplate).
+Build scripts are mixed of [GregTechCEu/Buildscripts](https://github.com/GregTechCEu/Buildscripts) & [MagicSweepy/ModDevTemplate](https://github.com/MagicSweepy/ModDevTemplate).
